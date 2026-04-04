@@ -49,8 +49,8 @@ public class DeveloperTest {
         // for Gradescope, since our team went through some changes. Also middle names?
         assertTrue(t.getMembers().contains("ALEXANDER"),"Team should contain ALEXANDER");
         assertTrue(t.getMembers().contains("WYATT"),"Team should contain WYATT");
-        assertTrue(t.getMembers().contains("DAVID HOING"),"Team should contain DAVID HOING");
-        assertTrue(t.getMembers().contains("EMERSON JIANYI"),"Team should contain EMERSON JIANYI");
+        assertTrue(t.getMembers().contains("DAVID"),"Team should contain DAVID");
+        assertTrue(t.getMembers().contains("EMERSON"),"Team should contain EMERSON");
         assertTrue(t.getMembers().contains("HANSON"),"Team should contain HANSON");
         assertTrue(t.getMembers().contains("RAYMOND"),"Team should contain RAYMOND");
         assertTrue(t.getMembers().contains("ANDREW"),"Team should contain ANDREW");
