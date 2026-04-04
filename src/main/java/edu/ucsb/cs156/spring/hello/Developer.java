@@ -43,7 +43,7 @@ public class Developer {
         Team team = new Team("s26-xx");
         team.addMember("Alice");
         team.addMember("Bob");
-        team.addMember("Chris G.");
+        team.addMember("Emerson");
         team.addMember("Danny");
         team.addMember("Eve");
         team.addMember("Frances");
