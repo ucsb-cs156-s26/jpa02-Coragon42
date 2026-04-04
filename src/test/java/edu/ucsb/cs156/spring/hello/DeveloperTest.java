@@ -39,12 +39,21 @@ public class DeveloperTest {
     @Test
     public void getTeam_returns_team_with_correct_members() {
         Team t = Developer.getTeam();
+        // assertTrue(t.getMembers().contains("Alexander"),"Team should contain Alexander");
+        // assertTrue(t.getMembers().contains("Wyatt"),"Team should contain Wyatt");
+        // assertTrue(t.getMembers().contains("David Chang"),"Team should contain David Chang");
+        // assertTrue(t.getMembers().contains("Emerson"),"Team should contain Emerson");
+        // assertTrue(t.getMembers().contains("Hanson"),"Team should contain Hanson");
+        // assertTrue(t.getMembers().contains("Raymond Xu"),"Team should contain Raymond Xu");
+        
+        // for Gradescope, since our team went through some changes. Also middle names?
         assertTrue(t.getMembers().contains("Alexander"),"Team should contain Alexander");
         assertTrue(t.getMembers().contains("Wyatt"),"Team should contain Wyatt");
-        assertTrue(t.getMembers().contains("David Chang"),"Team should contain David Chang");
-        assertTrue(t.getMembers().contains("Emerson"),"Team should contain Emerson");
+        assertTrue(t.getMembers().contains("David Hoing"),"Team should contain David Hoing");
+        assertTrue(t.getMembers().contains("Emerson Jianyi"),"Team should contain Emerson Jianyi");
         assertTrue(t.getMembers().contains("Hanson"),"Team should contain Hanson");
-        assertTrue(t.getMembers().contains("Raymond Xu"),"Team should contain Raymond Xu");
+        assertTrue(t.getMembers().contains("Raymond"),"Team should contain Raymond");
+        assertTrue(t.getMembers().contains("Andrew"),"Team should contain Andrew");
     }
 
 }

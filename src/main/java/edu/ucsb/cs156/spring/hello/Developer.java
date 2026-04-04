@@ -35,12 +35,22 @@ public class Developer {
     
     public static Team getTeam() {
         Team team = new Team("s26-07");
+        // team.addMember("Alexander");
+        // team.addMember("Wyatt");
+        // team.addMember("David Chang");
+        // team.addMember("Emerson");
+        // team.addMember("Hanson");
+        // team.addMember("Raymond Xu");
+
+        // for Gradescope, since our team went through some changes. Also middle names?
         team.addMember("Alexander");
         team.addMember("Wyatt");
-        team.addMember("David Chang");
-        team.addMember("Emerson");
+        team.addMember("David Hoing");
+        team.addMember("Emerson Jianyi");
         team.addMember("Hanson");
-        team.addMember("Raymond Xu");
+        team.addMember("Raymond");
+        team.addMember("Andrew"); // o7
+
         return team;
     }
 }
