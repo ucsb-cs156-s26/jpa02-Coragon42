@@ -25,6 +25,10 @@ public class DeveloperTest {
         assertEquals("Emerson", Developer.getName());
     }
 
+    @Test
+    public void getGitHubId_returns_correct_id() {
+        assertEquals("Coragon42", Developer.getGithubId());
+    }
     // TODO: Add additional tests as needed to get to 100% jacoco line coverage, and
     // 100% mutation coverage (all mutants timed out or killed)
 
