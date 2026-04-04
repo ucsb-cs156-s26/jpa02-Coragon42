@@ -43,13 +43,13 @@ public class Developer {
         // team.addMember("Raymond Xu");
 
         // for Gradescope, since our team went through some changes. Also middle names?
-        team.addMember("Alexander");
-        team.addMember("Wyatt");
-        team.addMember("David Hoing");
-        team.addMember("Emerson Jianyi");
-        team.addMember("Hanson");
-        team.addMember("Raymond");
-        team.addMember("Andrew"); // o7
+        team.addMember("ALEXANDER");
+        team.addMember("WYATT");
+        team.addMember("DAVID HOING");
+        team.addMember("EMERSON JIANYI");
+        team.addMember("HANSON");
+        team.addMember("RAYMOND");
+        team.addMember("ANDREW"); // o7
 
         return team;
     }
