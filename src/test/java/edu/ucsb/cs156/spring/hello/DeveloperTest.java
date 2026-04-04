@@ -46,7 +46,5 @@ public class DeveloperTest {
         assertTrue(t.getMembers().contains("Hanson"),"Team should contain Hanson");
         assertTrue(t.getMembers().contains("Raymond Xu"),"Team should contain Raymond Xu");
     }
-    // TODO: Add additional tests as needed to get to 100% jacoco line coverage, and
-    // 100% mutation coverage (all mutants timed out or killed)
 
 }
